@@ -83,3 +83,11 @@ No borres el checkpoint ni recrees los lotes para una ejecución normal. Los con
 ### C2 · Ejecución del Job
 
 ![Ejecución exitosa del Job OpenFlights con las tareas bronze, silver y gold](Evidencias/c2-job-succeeded.png)
+
+### C2 · Reintento de la tarea Silver
+
+![Política de silver: un reintento inmediato y dos intentos en total](Evidencias/Reintento.png)
+
+### C2 · Disparador programado
+
+![Disparador diario a las 17:50](Evidencias/Disparador.png)
