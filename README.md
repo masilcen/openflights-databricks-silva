@@ -91,3 +91,57 @@ No borres el checkpoint ni recrees los lotes para una ejecución normal. Los con
 ### C2 · Disparador programado
 
 ![Disparador diario a las 17:50](Evidencias/Disparador.png)
+
+
+
+
+
+
+### Bronze · Ingesta incremental
+
+![SchemaLocation y archivo de origen](Evidencias/SchemaLocation_y_archivo_origen.png)
+
+![Conteo de filas del lote 1](Evidencias/Conteo_Lote_1.png)
+
+![Conteo de filas tras cargar el lote 2](Evidencias/Conteo_Lote_2.png)
+
+### Silver · Métricas antes y después
+
+![Métricas de calidad de Silver antes y después de la limpieza](Evidencias/Metricas_Silver.png)
+
+### C1 · Gold y calidad
+
+![Conteo de rutas por aerolínea](Evidencias/Conteo_Rutas_x_aerolinea.png)
+
+![Reglas de calidad de Gold](Evidencias/Reglas_Gold.png)
+
+![Fallo intencional en la prueba de calidad](Evidencias/Fallo_Intencional.png)
+
+### C3 · Gobernanza
+
+![Permisos del perfil lector](Evidencias/Permisos_Lector.png)
+
+![Validación del perfil lector, captura 1](Evidencias/Lector_1.png)
+
+![Validación del perfil lector, captura 2](Evidencias/Lector_2.png)
+
+### C4 · CI/CD
+
+![Evidencia del repositorio Git](Evidencias/Git.png)
+
+![Job OpenFlights del bundle desplegado en dev](Evidencias/Job_openflights_bundle_dev_silva.png)
+
+![Ejecución del Job del bundle en dev](Evidencias/Job_ejecucion_DEV.png)
+
+![Job OpenFlights del bundle desplegado en prod](Evidencias/Job_openflights_bundle_prod_silva.png)
+
+![Ejecución del Job del bundle en prod](Evidencias/Job_ejecucion_PROD.png)
+
+### C5 · Observabilidad y optimización
+
+![Linaje de las tablas de OpenFlights](Evidencias/Linaje.png)
+
+![Tabla seleccionada para liquid clustering](Evidencias/Tabla_para_liquid_clustering.png)
+
+![Evidencia de liquid clustering](Evidencias/Liquid_clustering.png)
+
